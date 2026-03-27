@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Vanessa Aizaawa - Terapias Orientais e Estética Integrativa. Acupuntura, massagem terapêutica, reflexologia e muito mais."
+    />
+    <meta name="theme-color" content="#832e52" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.4.1/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <style>
+      /* ===== GALERIA DE CARDS ===== */
+      .gallery-card {
+        background: #fff;
+        border: 1px solid #e8dde3;
+        border-radius: 14px;
+        overflow: hidden;
+        cursor: pointer;
+        transition:
+          border-color 0.2s ease,
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+        text-decoration: none;
+        display: block;
+        height: 100%;
+      }
+      .gallery-card:hover {
+        border-color: #832e52;
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(131, 46, 82, 0.12);
+        text-decoration: none;
+      }
+      .gallery-card-img {
+        width: 100%;
+        height: 180px;
+        background-color: #f5eef2;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .gallery-card-img .icon-bg {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: rgba(131, 46, 82, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1;
+        backdrop-filter: blur(2px);
+      }
+      .gallery-card-img .icon-bg i {
+        font-size: 22px;
+        color: #832e52;
+      }
+      .gallery-img-label {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(131, 46, 82, 0.8));
+        color: #fff;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 20px 12px 10px;
+        text-align: center;
+      }
+      .gallery-card-body {
+        padding: 16px 18px 18px;
+      }
+      .gallery-card-title {
+        font-size: 15px;
+        font-weight: 600;
+        color: #3a1a28;
+        margin: 0 0 8px;
+      }
+      .gallery-card-text {
+        font-size: 13px;
+        color: #7a5a67;
+        line-height: 1.6;
+        margin: 0 0 14px;
+      }
+      .badge-agendar {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #832e52;
+        background: rgba(131, 46, 82, 0.08);
+        border: 1px solid rgba(131, 46, 82, 0.25);
+        border-radius: 20px;
+        padding: 4px 14px;
+        transition: background 0.15s;
+      }
+      .gallery-card:hover .badge-agendar {
+        background: rgba(131, 46, 82, 0.15);
+      }
+    </style>
+
+    <title>Vanessa Aizaawa - Terapias Orientais e Estética Integrativa</title>
+  </head>
+
+  <body>
+    <header class="topo">
+      <div class="content">
+        <div class="flex">
+          <img src="./Imagem/Logo.png" alt="Logotipo da Vanessa Aizaawa" />
+          <div id="myNav" class="overlay">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()"
+              >&times;</a
+            >
+            <ul class="overlay-content">
+              <li><a href="#terapia-oriental">Terapias Orientais</a></li>
+              <li><a href="#estetica-integrativa">Estética Integrativa</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+          <span
+            id="hamburguer_menu"
+            style="font-size: 30px; cursor: pointer"
+            onclick="openNav()"
+            role="button"
+            tabindex="0"
+            aria-label="Abrir menu de navegação"
+            >&#9776;</span
+          >
+          <nav class="menu">
+            <ul class="flex">
+              <li><a href="#terapia-oriental">Terapias Orientais</a></li>
+              <li><a href="#estetica-integrativa">Estética Integrativa</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div class="content flex">
+        <div class="textos">
+          <h1>Seja muito bem vinda(o)!</h1>
+          <p>
+            A arte de promover bem estar, saúde e beleza através das terapias
+            orientais e estética integrativa, posso afirmar que vem da
+            observação da natureza. Cada dia me torno mais receptiva, sensível e
+            consciente do amor e da perfeição do Grande Criador. Minha eterna
+            gratidão por ser um canal de luz e contribuir para sua evolução.
+          </p>
+          <button
+            id="btn_banner"
+            aria-label="Agende sua avaliação via WhatsApp"
+          >
+            Agende sua avaliação
+          </button>
+        </div>
+        <img
+          src="./Imagem/topo.png"
+          alt="Desenho com duas caixas de presentes e dois personagens"
+        />
+      </div>
+    </section>
+
+    <main class="conteudo_principal espacamento_secao">
+      <div class="content flex conteudo_servicos">
+        <!-- ===== TERAPIAS ORIENTAIS ===== -->
+        <section class="conteudo_cartoes flex" id="terapia-oriental">
+          <div class="titulo_cartoes flex">
+            <h2>Terapias Orientais</h2>
+          </div>
+          <div class="row artigos w-100 g-4">
+            <!-- Card 1 - Acupuntura -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Desejo%20agendar%20uma%20sess%C3%A3o%20de%20*Acupuntura*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Acupuntura.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-syringe"></i></div>
+                  <div class="gallery-img-label">Acupuntura</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Acupuntura</h5>
+                  <p class="gallery-card-text">
+                    Arte milenar da Medicina Tradicional Chinesa que promove bem
+                    estar, harmonia e equilíbrio Biopsicossocial.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 2 - Massagem Terapêutica -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="100"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Massagem%20Terap%C3%AAutica*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Massagem.png&quot;);
+                  "
+                >
+                  <div class="icon-bg">
+                    <i class="fas fa-hand-holding-heart"></i>
+                  </div>
+                  <div class="gallery-img-label">Massagem Terapêutica</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Massagem Terapêutica</h5>
+                  <p class="gallery-card-text">
+                    Alivia tensões musculares e estimula a circulação e energia
+                    vital através de manobras manuais no corpo.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 3 - Reflexologia Podal -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Reflexologia%20Podal*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Reflexologia.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-foot"></i></div>
+                  <div class="gallery-img-label">Reflexologia Podal</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Reflexologia Podal</h5>
+                  <p class="gallery-card-text">
+                    Atua na prevenção e tratamento de disfunções energéticas e
+                    desbloqueio dos chakras através de massagem.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 4 - Ventosaterapia -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="300"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Ventosaterapia*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Ventosaterapia.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-droplet"></i></div>
+                  <div class="gallery-img-label">Ventosaterapia</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Ventosaterapia</h5>
+                  <p class="gallery-card-text">
+                    Técnica com copos para produzir sucção na pele, facial e
+                    corporal, para diversas finalidades terapêuticas.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 5 - Moxabustão -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="400"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Moxabust%C3%A3o*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Moxabustao.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-fire"></i></div>
+                  <div class="gallery-img-label">Moxabustão</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Moxabustão</h5>
+                  <p class="gallery-card-text">
+                    Utiliza Artemísia seca para doar energia, aliviando
+                    principalmente dores musculares e fadiga física e mental.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 6 - Reiki -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="500"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Reiki*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="background-image: url(&quot;./Imagem/Reiki.png&quot;)"
+                >
+                  <div class="icon-bg"><i class="fas fa-spa"></i></div>
+                  <div class="gallery-img-label">Reiki</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Reiki</h5>
+                  <p class="gallery-card-text">
+                    Canalização de energia pelos chakras para melhorar a
+                    vibração, aliviando stress, ansiedade e bloqueios
+                    emocionais.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== ESTÉTICA INTEGRATIVA ===== -->
+        <section class="conteudo_cartoes flex" id="estetica-integrativa">
+          <div class="titulo_cartoes flex">
+            <h2>Estética Integrativa</h2>
+          </div>
+          <div class="row artigos w-100 g-4">
+            <!-- Card 7 - Drenagem Linfática -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Drenagem%20Linf%C3%A1tica*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/drenagem-linfatica.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-water"></i></div>
+                  <div class="gallery-img-label">Drenagem Linfática</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Drenagem Linfática</h5>
+                  <p class="gallery-card-text">
+                    Estimula o sistema linfático, promovendo a eliminação de
+                    toxinas e proporcionando bem-estar geral ao corpo.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 8 - Limpeza de Pele -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="100"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Limpeza%20de%20Pele*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/LimpezaDePele.png&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-face-smile"></i></div>
+                  <div class="gallery-img-label">Limpeza de Pele</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Limpeza de Pele</h5>
+                  <p class="gallery-card-text">
+                    Procedimento que remove impurezas e resíduos da pele,
+                    deixando-a mais limpa, radiante e saudável.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 9 - Aromaterapia -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Aromaterapia*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Aromaterapia.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-leaf"></i></div>
+                  <div class="gallery-img-label">Aromaterapia</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Aromaterapia</h5>
+                  <p class="gallery-card-text">
+                    Prática integrativa que utiliza aromas naturais extraídos de
+                    óleos essenciais de plantas e flores para bem-estar
+                    integral.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 10 - Redução de Medidas -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="300"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Redu%C3%A7%C3%A3o%20de%20Medidas*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/ReducaoDeMedidas.png&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-heart-pulse"></i></div>
+                  <div class="gallery-img-label">Redução de Medidas</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Redução de Medidas</h5>
+                  <p class="gallery-card-text">
+                    Tratamento que combina técnicas para reduzir medidas e
+                    melhorar o contorno corporal de forma harmônica.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 11 - Estrias e Celulites -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="400"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20para%20*Estrias%20e%20Celulites*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Estrias_e_Celulites.png&quot;);
+                  "
+                >
+                  <div class="icon-bg"><i class="fas fa-heart-pulse"></i></div>
+                  <div class="gallery-img-label">Estrias e Celulites</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Estrias e Celulites</h5>
+                  <p class="gallery-card-text">
+                    Tratamento especializado que reduz a aparência de estrias e
+                    celulites através de técnicas comprovadas.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Card 12 - Homeopatia -->
+            <div
+              class="col-lg-4 col-md-4 col-sm-6 col-12"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="500"
+            >
+              <a
+                href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Homeopatia*."
+                class="gallery-card"
+                target="_blank"
+              >
+                <div
+                  class="gallery-card-img"
+                  style="
+                    background-image: url(&quot;./Imagem/Homeopatia.jpg&quot;);
+                  "
+                >
+                  <div class="icon-bg">
+                    <i class="fas fa-mortar-pestle"></i>
+                  </div>
+                  <div class="gallery-img-label">Homeopatia</div>
+                </div>
+                <div class="gallery-card-body">
+                  <h5 class="gallery-card-title">Homeopatia</h5>
+                  <p class="gallery-card-text">
+                    Prática terapêutica natural que utiliza substâncias
+                    mineralizadas para estimular a capacidade de cura do corpo.
+                  </p>
+                  <span class="badge-agendar">Agendar</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Galeria de Trabalhos -->
+    <section class="galeria-secao espacamento_secao" id="galeria">
+      <div class="content">
+        <div class="titulo_cartoes flex mb-5">
+          <h2>Galeria de Trabalhos</h2>
+        </div>
+
+        <div class="row artigos w-100 g-4">
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/Acupuntura.jpg"
+                  alt="Acupuntura - Trabalho"
+                />
+                <div class="galeria-overlay">
+                  <i class="fas fa-syringe"></i>
+                </div>
+              </div>
+              <div class="galeria-info">
+                <h4>Sessão de Acupuntura</h4>
+                <p>Tratamento especializado em Acupuntura</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="100"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img src="./Imagem/Massagem.png" alt="Massagem - Trabalho" />
+                <div class="galeria-overlay">
+                  <i class="fas fa-hand-holding-heart"></i>
+                </div>
+              </div>
+              <div class="galeria-info">
+                <h4>Massagem Terapêutica</h4>
+                <p>Técnica de relaxamento e alívio de tensões</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="200"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/Reflexologia.jpg"
+                  alt="Reflexologia - Trabalho"
+                />
+                <div class="galeria-overlay"><i class="fas fa-foot"></i></div>
+              </div>
+              <div class="galeria-info">
+                <h4>Reflexologia Podal</h4>
+                <p>Terapia nos pés para equilíbrio total</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="300"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/Ventosaterapia.jpg"
+                  alt="Ventosaterapia - Trabalho"
+                />
+                <div class="galeria-overlay">
+                  <i class="fas fa-droplet"></i>
+                </div>
+              </div>
+              <div class="galeria-info">
+                <h4>Ventosaterapia</h4>
+                <p>Técnica de sucção para liberação energética</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="400"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/Moxabustao.jpg"
+                  alt="Moxabustão - Trabalho"
+                />
+                <div class="galeria-overlay"><i class="fas fa-fire"></i></div>
+              </div>
+              <div class="galeria-info">
+                <h4>Moxabustão</h4>
+                <p>Arte milenar de aquecimento terapêutico</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="500"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img src="./Imagem/Reiki.png" alt="Reiki - Trabalho" />
+                <div class="galeria-overlay"><i class="fas fa-spa"></i></div>
+              </div>
+              <div class="galeria-info">
+                <h4>Reiki</h4>
+                <p>Canalização de energia para cura</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="100"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/drenagem-linfatica.jpg"
+                  alt="Drenagem Linfática - Trabalho"
+                />
+                <div class="galeria-overlay"><i class="fas fa-water"></i></div>
+              </div>
+              <div class="galeria-info">
+                <h4>Drenagem Linfática</h4>
+                <p>Eliminação de toxinas e inchaços</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="200"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/LimpezaDePele.png"
+                  alt="Limpeza de Pele - Trabalho"
+                />
+                <div class="galeria-overlay">
+                  <i class="fas fa-face-smile"></i>
+                </div>
+              </div>
+              <div class="galeria-info">
+                <h4>Limpeza de Pele</h4>
+                <p>Renovação da pele radiante</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="300"
+          >
+            <div class="galeria-item">
+              <div class="galeria-img">
+                <img
+                  src="./Imagem/Aromaterapia.jpg"
+                  alt="Aromaterapia - Trabalho"
+                />
+                <div class="galeria-overlay"><i class="fas fa-leaf"></i></div>
+              </div>
+              <div class="galeria-info">
+                <h4>Aromaterapia</h4>
+                <p>Aromas naturais para bem-estar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner" id="sobre">
+      <div class="content flex">
+        <img src="./Imagem/sobre.png" alt="Vanessa Aizaawa" />
+        <div class="textos">
+          <img src="./Imagem/Logo.png" alt="Logotipo da Vanessa Aizaawa" />
+          <p>
+            Profissional em Acupuntura e Terapias Orientais <br />
+            CRTO nº 3441 <br />
+            Formada pelo Instituto Shen Long <br />
+            Atuou como assistente do Dr Domenico Scilipot <br />
+            Discípula do Prof. Paulo Américo Vieira, introdutor dos Herbais
+            Chineses no Brasil.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="conteudo_formulario flex" id="contato">
+      <div class="content flex">
+        <form class="formulario_contato flex">
+          <h2>Entre em contato</h2>
+          <input class="input" id="input_nome" type="text" placeholder="Nome" />
+          <input
+            class="input"
+            id="input_email"
+            type="text"
+            placeholder="E-mail"
+          />
+          <input
+            class="input"
+            id="input_telefone"
+            type="text"
+            placeholder="Telefone"
+          />
+          <textarea
+            class="input"
+            id="input_mensagem"
+            rows="1"
+            maxlength="280"
+            placeholder="Mensagem..."
+          ></textarea>
+          <button onclick="enviarMensagem()" type="button" id="btn_mensagem">
+            Enviar mensagem
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <div class="conteudo_rodape flex">
+      <div class="content flex">
+        <footer class="rodape flex">
+          <p>&copy; Todos os direitos reservados</p>
+          <p>Desenvolvido por Luciana Ferraz do Amaral Martins</p>
+        </footer>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.4.1/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

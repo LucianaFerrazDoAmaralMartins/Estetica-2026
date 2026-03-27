@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Vanessa Aizaawa</title>
+</head>
+
+<body>
+    <header class="topo">
+        <!-- é o Wrapper, Container, Embrulho -->
+        <div class="content">
+            <div class="flex">
+                <img src="./Imagem/Logo.png" alt="Logotipo da Vanessa Aizaawa">
+                <div id="myNav" class="overlay">
+                    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                    <ul class="overlay-content">
+                        <li><a href="#terapia-oriental">Terapias Orientais</a></li>
+                        <li><a href="#estetica-integrativa">Estética Integrativa</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                  </div>
+                  <span id="hamburguer_menu"style="font-size:30px;cursor:pointer;" onclick="openNav()">&#9776;</span>
+                <nav class="menu">
+                    <ul class="flex">
+                        <li><a href="#terapia-oriental">Terapias Orientais</a></li>
+                        <li><a href="#estetica-integrativa">Estética Integrativa</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </div> <!-- Fim class="flex" -->
+
+        </div> <!-- Fim class="content" -->
+
+    </header> <!-- Fim topo -->
+    <section class="banner">
+        <div class="content flex">
+            <div class="textos">
+                <h1>Lorem ipsum dolor sit</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur assumenda aperiam facere ab
+                    voluptas quas quis possimus optio, reprehenderit quae! Labore blanditiis aspernatur quisquam
+                    deserunt.</p>
+                <button id="btn_banner">Botão</button>
+            </div>
+            <img src="./Imagem/topo.png" alt="Desenho com duas caixas de presentes e dois personagens">
+
+        </div>
+
+    </section><!-- Fim class="banner" -->
+
+    <main class="conteudo_principal espacamento_secao">
+        <div class="content flex conteudo_servicos">
+            <section class="conteudo_cartoes flex" id="terapia-oriental">
+                <div class="titulo_cartoes flex">
+                    <h2>Terapias Orientais</h2>
+                </div>
+                <div class="artigos flex">
+                    <!-- inicio do card 1 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Desejo%20agendar%20uma%20sess%C3%A3o%20de%20*Acupuntura*."
+                        class="cartoes">
+                        <div class="box_cartoes flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Acupuntura</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 1 -->
+
+                    <!-- inicio do card 2 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Massagem%20Terap%C3%AAutica*."
+                        class="cartoes">
+                        <div class="box_cartoes2 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Massagem terapêutica</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 2 -->
+
+                    <!-- inicio do card 3 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Reflexologia%20Podal*."
+                        class="cartoes">
+                        <div class="box_cartoes3 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Reflexologia Podal</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 3 -->
+
+                    <!-- inicio do card 4 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Ventosaterapia*."
+                        class="cartoes">
+                        <div class="box_cartoes4 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Ventosaterapia</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 4 -->
+
+                    <!-- inicio do card 5 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Moxabust%C3%A3o*."
+                        class="cartoes">
+                        <div class="box_cartoes5 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Moxabustão</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 5 -->
+
+                    <!-- inicio do card 6 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Reiki*."
+                        class="cartoes">
+                        <div class="box_cartoes6 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Reiki</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 6 -->
+                </div>
+            </section><!-- Fim class="conteudo_cartoes flex" -->
+
+            <section class="conteudo_cartoes flex" id="estetica-integrativa">
+                <div class="titulo_cartoes flex">
+                    <h2>Estética Integrativa</h2>
+                </div>
+                <div class="artigos flex">
+                    <!-- inicio do card 7 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Drenagem%20Linf%C3%A1tica*."
+                        class="cartoes">
+                        <div class="box_cartoes7 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Drenagem Linfática</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 7 -->
+
+                    <!-- inicio do card 8 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Limpeza%20de%20Pele*."
+                        class="cartoes">
+                        <div class="box_cartoes8 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Limpeza de Pele</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 8 -->
+
+                    <!-- inicio do card 9 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Aromaterapia*."
+                        class="cartoes">
+                        <div class="box_cartoes9 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Aromaterapia</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 9 -->
+
+                    <!-- inicio do card 10 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Redu%C3%A7%C3%A3o%20de%20Medidas%22*."
+                        class="cartoes">
+                        <div class="box_cartoes10 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Redução de Medidas</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 10 -->
+
+                    <!-- inicio do card 11 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20para%20*Estrias%20e%20Celulites*."
+                        class="cartoes">
+                        <div class="box_cartoes11 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Estrias e Celulites</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 11 -->
+
+                    <!-- inicio do card 12 -->
+                    <a target="blank"
+                        href="https://api.whatsapp.com/send?phone=5511960649928&text=Quero%20agendar%20uma%20sess%C3%A3o%20de%20*Homeopatia*."
+                        class="cartoes">
+                        <div class="box_cartoes12 flex">
+
+                        </div>
+                        <div class="conteudo_cartoes">
+                            <h3>Homeopatia</h3>
+                            <p>Lorem ipsum dolor sit amet. Beatae commodi ratione saepe.
+                                Corporis temporibus perspiciatis.</p>
+                        </div>
+                    </a>
+                    <!-- fim do card 12 -->
+                </div>
+            </section><!-- Fim class="conteudo_cartoes flex" -->
+    </main>
+    <section class="banner" id="sobre">
+        <div class="content flex">
+            <img src="./Imagem/sobre.png" alt="Vanessa Aizaawa">
+            <div class="textos">
+                <h1>Sobre</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur assumenda aperiam facere ab
+                    voluptas quas quis possimus optio, reprehenderit quae! Labore blanditiis aspernatur quisquam
+                    deserunt.</p>
+                
+            </div>
+            
+
+        </div>
+
+    </section><!-- Fim class="banner" -->
+
+    <section class="conteudo_formulario flex" id="contato">
+        <div class="content flex">
+            <!-- <div class="sobre flex"> -->
+                <!-- <p>Telefone +55 11 9-6064-9928</p> -->
+                <!-- <p>E-mail vanessa21juliana@gmail.com</p> -->
+            <!-- </div> -->
+            <form class="formulario_contato flex">
+                <h2>Entre em contato</h2>
+                <input class="input" id="input_nome" type="text" placeholder="Nome">
+                <input class="input" id="input_email" type="text" placeholder="E-mail">
+                <input class="input" id="input_telefone" type="text" placeholder="Telefone">
+
+                <textarea class="input" id="input_mensagem" rows="1" maxlength="280"
+                    placeholder="Mensagem..."></textarea>
+
+                <button onclick="enviarMensagem()" type="button" id="btn_mensagem">Enviar mensagem</button>
+            </form>
+        </div>
+    </section><!-- Fim class="conteudo_formulario flex" -->
+
+    <div class="conteudo_rodape flex">
+        <div class="content flex">
+            <footer class="rodape flex">
+                <p>&copy; Todos os direitos reservados</p>
+                <p>Desenvolvido por Luciana Ferraz do Amaral Martins</p>
+            </footer>
+        </div>
+    </div>
+    <script>
+        function openNav() {
+          document.getElementById("myNav").style.width = "100%";
+        }
+        
+        function closeNav() {
+          document.getElementById("myNav").style.width = "0%";
+        }
+        </script>
+</body>
+
+</html>

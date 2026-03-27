@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Nunito:wght@400;700&family=Raleway:wght@400;600;700&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.content{
+    /* para o conteúdo não ficar colado nas margens */
+    width: 90%;
+    height: 100%;
+    /* tamanho de tela mais usado */
+    max-width: 1440px;
+    margin: auto;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo_servicos{
+    flex-direction: column;
+}
+.topo{
+    width: 100%;
+    background-color: #832e52;
+    padding: 14px 0;
+}
+.menu ul{
+    width: 600px;
+    list-style-type: none;
+    
+    
+}
+.menu ul li a{
+    text-decoration: none;
+}
+.menu a{
+    color: #fff;
+    font-family: Raleway;
+    font-size: 20px;
+    font-weight: 600;
+}
+menu a:hover{
+    text-decoration: underline;
+}
+.textos{
+    width: 389px;
+    height: 305px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.textos h1{
+    color: #fff;
+    font-family: Raleway;
+    font-size: 36px;
+    font-weight: 600;
+
+}
+.textos p{
+    color: #fff;
+    font-family: Raleway;
+    font-size: 19px;
+    font-weight: 400;
+}
+#btn_banner{
+    color: #fff;
+    font-family: Raleway;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 40px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #832e52;
+    margin-top: 30px;
+}
+#btn_banner:hover{
+    color: #832e52;
+    background-color: #F9F9F9;
+}
+.banner{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #27494e;
+    height: 600px;
+    left: 0px;
+    top: 65px;
+}
+.titulo_cartoes h2{
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38px;
+    margin-bottom: 50px;
+
+}
+.artigos{
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+   
+    
+}
+.cartoes{
+    width: 340px;
+    height: 423px;
+    left: 101px;
+    top: 775px;
+    background: #FFFFFF;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 100px;
+    text-decoration: none;
+    color: #000;
+}
+.box_cartoes{
+    width: 340px;
+    height: 222px;
+    background-image:url(../Imagem/Acupuntura.jpg);
+    background-size: cover;
+}
+.box_cartoes2{
+    width: 340px;
+    height: 222px;
+    background-image:url(../Imagem/Massagem.png);
+    background-size: cover;
+}
+
+.box_cartoes3{
+    width: 340px;
+    height: 222px;
+    background-image:url(../Imagem/Reflexologia.jpg);
+    background-size: cover;
+}
+
+.box_cartoes4{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Ventosaterapia.jpg);
+    background-size: cover;
+}
+.box_cartoes5{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Moxabustao.jpg);
+    background-size: cover;
+}
+.box_cartoes6{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Reiki.png);
+    background-size: cover;
+}
+.box_cartoes7{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/drenagem-linfatica.jpg);
+    background-size: cover;
+}
+.box_cartoes8{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/LimpezaDePele.png);
+    background-size: cover;
+}
+.box_cartoes9{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Aromaterapia.jpg);
+    background-size: cover;
+}
+.box_cartoes10{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/ReducaoDeMedidas.png);
+    background-size: cover;
+}
+.box_cartoes11{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Estrias_e_Celulites.png);
+    background-size: cover;
+}
+.box_cartoes12{
+    width: 340px;
+    height: 222px;
+    background-image: url(../Imagem/Homeopatia.jpg);
+    background-size: cover;
+}
+.conteudo_cartoes h3{
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 28px;
+    margin-top: 20px;
+    margin-left: 20px;
+
+} 
+.conteudo_cartoes p{
+    font-family: Lato;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 10px;
+    padding-left:20px;
+    width: 70%; 
+}
+.conteudo_cartoes{
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+       
+}
+.espacamento_secao{
+    /* vertical(encima e embaixo)/horizontal (direita, esquerda) */
+    padding: 10vh 0;
+}
+.conteudo_principal{
+background-color: #f6dbd5;
+}
+.conteudo_formulario{ 
+    width: 100%; 
+    background-color:#a26370;
+    
+} 
+.formulario_contato{
+    width: 100%;
+    height: 750px;
+    flex-direction: column;
+    justify-content: center; 
+}    
+.formulario_contato h2{
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38px;
+    margin-bottom: 50px;
+    color: #fff;
+
+}
+.input{
+    font-family: Lato;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 22px;
+    padding: 0.5em;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    margin-bottom: 20px;
+    width: 470px;
+    height: 65px;
+    border: none;
+}
+#input_nome, 
+#input_email,
+#input_telefone{
+    font-family: Lato;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 22px;
+    color: #6E7275;
+}
+
+#input_mensagem{
+    width: 470px;
+    height: 165px;
+    resize: none;
+    font-family: Lato;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 22px;
+    color: #6E7275;
+}
+#btn_mensagem{
+    width: 471px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background-color:#832e52;
+    color: #fff;
+    font-family: Lato;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 24px;
+}
+#btn_mensagem:hover{
+    color: #832e52;
+    background-color: #F9F9F9;
+}
+.conteudo_rodape{
+    flex-direction: column; 
+    justify-content: center; 
+    width: 100%;
+    background-color: #f6dbd5;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.rodape{
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    
+}
+.rodape p{
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    color: black;
+
+}
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(162,99,112, 0.8);
+    overflow-x: hidden;
+    transition: 0.5s;
+  }
+  
+  .overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .overlay a {
+    padding: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-family: Raleway;
+    font-size: 20px;
+    font-weight: 600;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .overlay a:hover, .overlay a:focus {
+    color:#F9F9F9;
+  }
+  
+  .overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+  }
+  #hamburguer_menu{
+      display: none;
+      color:#FFFFFF
+  }
+  
+  @media screen and (max-height: 450px) {
+    .overlay a {font-size: 20px}
+    .overlay .closebtn {
+    font-size: 40px;
+    top: 15px;
+    right: 35px;
+    }
+  }
+
+/* Responsividade é garantir a mesma experiência em variados dispositivos */
+/* ========= BREAKPOINT do 1024px até 1439px ============ */
+    @media (max-width:1439px){}
+
+/* ========= BREAKPOINT do 768 px até 1023 px ============ */
+    @media (max-width: 1023px){
+        .artigos{
+            justify-content: center;
+        }
+        .menu ul{
+            width: 450px;
+
+        }
+        .menu a{
+            font-size: 16px;
+        }
+        .banner img{
+            width: 60%;
+        }
+    }
+
+/* ========= BREAKPOINT do 767 px ============ */
+    @media (max-width: 767px){}
+
+/* ========= BREAKPOINT do 424 px ============ */
+    @media (max-width: 424px){
+        .menu ul{ 
+            display: none;
+
+        }
+        #hamburguer_menu{
+            display: block;
+        }
+        .conteudo_formulario{
+            
+            margin: 0 auto;
+                       
+        }
+        .input{
+            width: 350px;
+        }
+        #input_mensagem{
+            width: 350px;
+            
+        }
+        #btn_mensagem{
+            width: 350px;
+        }
+        .textos{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .banner .content{
+        flex-direction: column;
+        }
+        .rodape{
+           height: 80px;
+           padding: 60px;
+                      
+        }
+    }
